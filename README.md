@@ -13,9 +13,19 @@ Atualmente cuido de sites e web apps com foco duplo: **entregar features rápido
 - **Analytics:** PostHog, Google Search Console - decido o que construir a partir do que vejo
 - **Workflow:** Uso intensivo de IA para autonomia e velocidade
 
-#### 🔥 Projeto em Produção
+#### 🔥 Projeto KANBAN
 
-**[Virtumix](https://github.com/Cmurilo1)** - Plataforma web em produção com React, Vite, otimização de Core Web Vitals e sitemap no build. Foco em performance e SEO.
+Quadro Kanban mobile-first para gerenciar tarefas com arrastar e soltar — inclusive com suporte a touch.
+
+**Destaques:**
+- 🖱️ Drag and drop entre colunas (A Fazer, Fazendo, Feito)
+- 📱 Layout mobile-first, responsivo
+- 💾 LocalStorage — os dados sobrevivem ao recarregar, sem backend
+- 🎨 Tema dark com Tailwind CSS
+- ⚡ React 18 + TypeScript + Vite
+
+🔗 **Demo:** https://kanban-mobile-two.vercel.app
+💻 **Código:** https://github.com/Cmurilo1/kanbanmobile
 
 #### 🛠️ Tecnologias e Ferramentas
 
