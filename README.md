@@ -1,61 +1,81 @@
-### Olá, eu sou o Claudio Murilo 👋
+Olá, eu sou o Cláudio Murilo 👋
+Desenvolvedor em formação | Java + JavaScript | Linux (Ubuntu)
 
-**Programador Júnior | Frontend focado em superfícies web que ranqueiam**
+Atualmente cuido de sites e web apps com foco duplo: entregar recursos rápido e fazer esses sites ranquearem. O uso de IA não é diferencial pra mim, é requisito no meu fluxo de trabalho diário.
 
-Atualmente cuido de sites e web apps com foco duplo: **entregar features rápido e fazer esses sites ranquearem**. Uso de IA não é diferencial pra mim, é requisito no meu workflow diário.
+🔥 Foco atual: Java Back-End — Cronograma de 300 dias
+📍 Dia atual: 11/300 — Caixa Completo finalizado
+🎯 Objetivo: Vaga como desenvolvedor Java — home office ou presencial em São Luís-MA
+🚀 O que eu entrego
+Back-End — Java (foco atual)
+Java 17+, JDK, JVM, tipos primitivos, casting
+Condicionais if/else, switch clássico e switch expressions
+Laços while, do-while, for, break e continue
+Métodos, sobrecarga, varargs, passagem por valor
+Entrada e saída com Scanner, arrays, mini-projetos
+Front-End — stack principal
+React 18, TypeScript, Vite, Tailwind e shadcn/ui — stack principal
+Firebase no lado web: Autenticação, Firestore, Cloud Functions
+Técnica de SEO forte: Core Web Vitals, dados estruturados, sitemaps, geração de sitemap no build, pré-render e como um SPA é de fato indexado
+Atuação: Transformação busca orgânica em canal de aquisição de verdade
+Analytics: PostHog, Google Search Console — decidido o que construir a partir do que vemos
+Fluxo de trabalho: Uso intensivo de IA para autonomia e velocidade
+💰 Projeto em destaque — Caixa Completo (Java)
+Mini-projeto do Dia 11 do meu cronograma de 300 dias em Java.
 
-#### 🚀 O que eu entrego
+O que ele faz:
 
-- **React 18, TypeScript, Vite, Tailwind e shadcn/ui** - stack principal
-- **Firebase no lado web:** Auth, Firestore, Cloud Functions
-- **SEO técnico forte:** Core Web Vitals, dados estruturados, sitemaps, geração de sitemap no build, prerender e como uma SPA é de fato indexada
-- **Performance:** Transformo busca orgânica em canal de aquisição de verdade
-- **Analytics:** PostHog, Google Search Console - decido o que construir a partir do que vejo
-- **Workflow:** Uso intensivo de IA para autonomia e velocidade
+Depositar e sacar com Scanner
+Repetir o menu com do-while até digitar 0
+Mostrar extrato com for + array
+Guardar os movimentos e mostrar no final
+Teste real:
 
-#### 🔥 Projeto KANBAN
+Saldo inicial: 1000
++ Depositar 5000 = 6000
+- Sacar 2000 = 4000
+Extrato: 5000 e -2000
+Saldo final: 4000
+Aprendizado:
+Quebrei com InputMismatchException porque digitei 1- no Scanner. Entendi que o nextInt() só aceita número puro, corrigi e funcionou.
 
+📂 Repositório: java-estudos → CaixaCompleto.java
+
+📌 Projeto KANBAN
 Quadro Kanban mobile-first para gerenciar tarefas com arrastar e soltar — inclusive com suporte a touch.
 
-**Destaques:**
-- 🖱️ Drag and drop entre colunas (A Fazer, Fazendo, Feito)
-- 📱 Layout mobile-first, responsivo
-- 💾 LocalStorage — os dados sobrevivem ao recarregar, sem backend
-- 🎨 Tema dark com Tailwind CSS
-- ⚡ React 18 + TypeScript + Vite
+Arraste e solte entre colunas (A Fazer, Fazendo, Feito)
+Layout mobile-first, responsivo
+LocalStorage — os dados sobrevivem ao recarregar, sem backend
+Tema escuro com Tailwind CSS
+React 18 + TypeScript + Vite
+🔗 Demonstração: https://kanban-mobile-two.vercel.app
+💻 Código: https://github.com/Cmurilo1/kanbanmobile
 
-🔗 **Demo:** https://kanban-mobile-two.vercel.app
-💻 **Código:** https://github.com/Cmurilo1/kanbanmobile
+🛠️ Tecnologias e Ferramentas
+Java
+JavaScript
+TypeScript
+React
+Tailwind
+Linux
+VS Code
 
-#### 🛠️ Tecnologias e Ferramentas
+📚 Formação (Alura)
+Categoria	Curso	Status
+Front	React 18, Hooks, API de Contexto, Redux	✅
+Front	TypeScript e JavaScript ES6+	✅
+Front	Tailwind, SASS, BEM, SMACSS	✅
+Web	SEO Técnico, Core Web Vitals, Sitemap	✅
+Web	Firebase, APIs REST/GraphQL	✅
+Java	Java Back-End — Cronograma 300 dias (Dia 11/300)	🔥 Em andamento
+🎯 Foco Atual
+Estudando e aplicando: POO em Java, encapsulamento, herança e polimorfismo, coleções, exceções, JDBC e Spring Boot. Documentando tudo em vídeo no LinkedIn e TikTok como uhcodigo-Java.
 
-![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+Próximo passo: Dia 12 — Arrays e métodos
 
-#### 🎓 Formação (Alura)
-
-| Categoria | Curso | Status |
-| :--- | :--- | :--- |
-| Front | React 18, Hooks, Context API, Redux | ✅ |
-| Front | TypeScript e JavaScript ES6+ | ✅ |
-| Front | Tailwind, SASS, BEM, SMACSS | ✅ |
-| Web | SEO Técnico, Core Web Vitals, Sitemaps | ✅ |
-| Back | Firebase, APIs REST/GraphQL | ✅ |
-| Infra | Git, GitHub, Gitflow, Scrum/Kanban | ✅ |
-
-#### 📈 Foco Atual
-
-Estudando e aplicando: **Prerender, geração de sitemap no build, dados estruturados, otimização de Core Web Vitals e uso intensivo de IA no desenvolvimento para entregar mais rápido.**
-
-#### 📫 Vamos nos conectar?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/cmurilo1)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:contatocodegeniuss@gmail.com)
-
-> **Senioridade não é requisito. Entregar é.** - Autonomia e velocidade importam mais do que anos de experiência.
+📫 Vamos nos conectar?
+LinkedIn: https://www.linkedin.com/in/claudiomurilo
+E-mail: contato@claudegenius.com
+TikTok / Instagram: @uhcodigo — conteúdo de Java todos os dias
+Antiguidade não é requisito. Entregar é. Autonomia e velocidade importam mais que anos de experiência.
