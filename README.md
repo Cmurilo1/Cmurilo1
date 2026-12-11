@@ -76,7 +76,7 @@ Estudando e aplicando POO em Java, encapsulamento, herança e polimorfismo, cole
 
 ## 📫 Vamos nos conectar?
 
-- [LinkedIn](https://www.linkedin.com/in/claudiomurilo)
+- [LinkedIn](https://www.linkedin.com/in/cmurilo1)
 - E-mail: contato@claudegenius.com
 - Instagram: [@uhcodigo](https://www.instagram.com/uhcodigo/)
 - TikTok: [@java.do.zero](https://www.tiktok.com/@java.do.zero)
