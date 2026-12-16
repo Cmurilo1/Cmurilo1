@@ -5,7 +5,7 @@
 Cuido de sites e web apps com foco em entregar recursos rápido e fazer esses sites ranquearem. IA não é diferencial para mim: é requisito no meu fluxo de trabalho diário.
 
 - 🔥 **Foco atual:** Java Back-End — cronograma de 300 dias
-- 📍 **Dia atual:** 11/300 — Caixa Completo finalizado
+- 📍 **Dia atual:** 25/300 — Lógica de programação I concluída (50h estudadas)
 - 🎯 **Objetivo:** vaga como desenvolvedor Java, home office ou presencial em São Luís-MA
 
 ## 🚀 O que eu entrego
@@ -66,13 +66,13 @@ Java · JavaScript · TypeScript · React · Tailwind · Linux · VS Code
 | Front | Tailwind, SASS, BEM, SMACSS | ✅ |
 | Web | SEO Técnico, Core Web Vitals, Sitemap | ✅ |
 | Web | Firebase, APIs REST/GraphQL | ✅ |
-| Java | Java Back-End — Cronograma 300 dias (Dia 11/300) | 🔥 Em andamento |
+| Java | Java Back-End — Cronograma 300 dias (Dia 25/300) | 🔥 Em andamento |
 
 ## 🎯 Foco atual
 
 Estudando e aplicando POO em Java, encapsulamento, herança e polimorfismo, coleções, exceções, JDBC e Spring Boot. Documento o processo em vídeo no LinkedIn, Instagram e TikTok.
 
-**Próximo passo:** Dia 12 — Arrays e métodos.
+**Próximo passo:** Dia 26 — Lógica de programação II.
 
 ## 📫 Vamos nos conectar?
 
