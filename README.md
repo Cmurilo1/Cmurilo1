@@ -26,7 +26,15 @@ Cuido de sites e web apps com foco em entregar recursos rápido e fazer esses si
 - Analytics com PostHog e Google Search Console
 - Uso intensivo de IA para autonomia e velocidade
 
-## 💰 Projeto em destaque — Caixa Completo (Java)
+## ☕ Projeto em destaque — Sistema para Barbearias (Java + Spring Boot + MySQL)
+
+Sistema para barbearias em Java, construído etapa por etapa. Etapas 1-4 fechadas: terminal, arquivo, MySQL e API Spring Boot que lista e agenda com regra 9h-19h e trava UNIQUE. A próxima etapa é a tela de agendamento online.
+
+📂 [Repositório sistema-barbearia-java](https://github.com/Cmurilo1/sistema-barbearia-java)
+
+## 📌 Outros projetos
+
+### 💰 Caixa Completo (Java)
 
 Mini-projeto do Dia 11 do cronograma de 300 dias em Java.
 
@@ -41,7 +49,13 @@ Mini-projeto do Dia 11 do cronograma de 300 dias em Java.
 
 📂 [Repositório java-estudos](https://github.com/Cmurilo1/java-estudos)
 
-## 📌 Projeto Kanban
+### 🎵 Buscador de Música
+
+Buscador de música com preview e favoritos — React, TypeScript e iTunes API.
+
+💻 [Código](https://github.com/Cmurilo1/buscador-de-musica)
+
+### 📌 Projeto Kanban
 
 Quadro Kanban mobile-first para gerenciar tarefas com arrastar e soltar, inclusive com suporte a touch.
 
@@ -52,33 +66,3 @@ Quadro Kanban mobile-first para gerenciar tarefas com arrastar e soltar, inclusi
 - React 18 + TypeScript + Vite
 
 🔗 [Demonstração](https://kanban-mobile-two.vercel.app) · 💻 [Código](https://github.com/Cmurilo1/kanban-mobile)
-
-## 🛠️ Tecnologias e ferramentas
-
-Java · JavaScript · TypeScript · React · Tailwind · Linux · VS Code
-
-## 📚 Formação (Alura)
-
-| Categoria | Curso | Status |
-|---|---|---|
-| Front | React 18, Hooks, API de Contexto, Redux | ✅ |
-| Front | TypeScript e JavaScript ES6+ | ✅ |
-| Front | Tailwind, SASS, BEM, SMACSS | ✅ |
-| Web | SEO Técnico, Core Web Vitals, Sitemap | ✅ |
-| Web | Firebase, APIs REST/GraphQL | ✅ |
-| Java | Java Back-End — Cronograma 300 dias (Dia 25/300) | 🔥 Em andamento |
-
-## 🎯 Foco atual
-
-Estudando e aplicando POO em Java, encapsulamento, herança e polimorfismo, coleções, exceções, JDBC e Spring Boot. Documento o processo em vídeo no LinkedIn, Instagram e TikTok.
-
-**Próximo passo:** Dia 26 — Lógica de programação II.
-
-## 📫 Vamos nos conectar?
-
-- [LinkedIn](https://www.linkedin.com/in/cmurilo1)
-- E-mail: contato@claudegenius.com
-- Instagram: [@uhcodigo](https://www.instagram.com/uhcodigo/)
-- TikTok: [@java.do.zero](https://www.tiktok.com/@java.do.zero)
-
-> Antiguidade não é requisito. Entregar é. Autonomia e velocidade importam mais que anos de experiência.
